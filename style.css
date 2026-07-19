@@ -129,3 +129,45 @@ body {
         transform: translateY(-5px);
     background-color: rgb(78, 1, 78);
 }
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .header {
+        height: 140px;
+    }
+
+    .header img {
+        width: 130px;
+        height: 130px;
+        bottom: -65px;
+    }
+
+    .content {
+        padding: 80px 18px 20px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .content h4 {
+        font-size: 18px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .content .container {
+        gap: 15px;
+    }
+}
