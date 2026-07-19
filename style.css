@@ -116,3 +116,16 @@ body {
     transform: translateY(-5px);
     background-color: var(--primary-dark);
 }
+.content .social-links .container a{
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: purple;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.content .social-links .container a:hover{
+        transform: translateY(-5px);
+    background-color: rgb(78, 1, 78);
+}
