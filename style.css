@@ -103,3 +103,16 @@ body {
     gap: 30px;
     justify-content: center;
 }
+.content .skills .container span{
+    color: var(--text);
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: var(--primary);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.content .skills .container span:hover{
+    color: #fff;
+    transform: translateY(-5px);
+    background-color: var(--primary-dark);
+}
